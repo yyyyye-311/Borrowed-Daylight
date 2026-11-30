@@ -1,5 +1,5 @@
 // One continuous track for reading. It is independent of the original film volume.
-const dialogueMusic=new Audio('https://cdn.jsdelivr.net/gh/yyyyye-311/jielai@main/media/dialogue-music.mp3');
+const dialogueMusic=new Audio('https://cdn.jsdelivr.net/gh/yyyyye-311/Borrowed-Daylight@main/media/dialogue-music.mp3');
 dialogueMusic.loop=true;dialogueMusic.preload='auto';dialogueMusic.volume=0;
 let musicFade=0,musicTarget=0;
 function syncDialogueMusic(){
