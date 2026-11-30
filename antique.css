@@ -1,0 +1,81 @@
+/* Physical paper edges and opaque clockwork. The stage stays mounted beneath it. */
+:root{--old-paper:url('art/aged-paper.png');--metal-grain:url('art/brushed-brass.jpg')}
+/* The image carries its own ragged alpha edge, so controls have no rectangular fill. */
+:is(.brass-button,.paper-button,.choice-option,.book-turn-button,.archive-small-button,.collection-filters button,.archive-tabs button,.person-index-button.active){
+ border:0;outline:0;border-radius:2px 7px 3px 6px;background:var(--old-paper) center/100% 100% no-repeat;color:#49321c;box-shadow:none;filter:drop-shadow(1px 3px 2px #0009);text-shadow:0 1px #fff2;position:relative;
+ transition:filter .2s,translate .2s,rotate .2s;backdrop-filter:none
+}
+:is(.brass-button,.paper-button,.book-turn-button,.archive-small-button,.collection-filters button,.archive-tabs button):hover{background:var(--old-paper) center/100% 100% no-repeat;filter:brightness(1.1) drop-shadow(1px 5px 3px #0009);translate:0 -2px;transform:rotate(-.6deg)}
+:is(.brass-button,.paper-button,.choice-option,.book-turn-button,.archive-small-button,.collection-filters button,.archive-tabs button):active{translate:0 1px;filter:brightness(.93) drop-shadow(0 1px 1px #0009)}
+button:focus-visible{outline:2px solid #f1cd7f!important;outline-offset:4px!important}
+.collection-filters button.active,.archive-tabs button.selected{color:#763820;filter:brightness(1.13) drop-shadow(0 2px 2px #0009)}
+.brass-button,.paper-button,.book-turn-button{padding:12px 24px;font-family:'SimSun',serif;letter-spacing:2px}
+.choice-option{padding-top:17px;padding-bottom:17px;background:var(--old-paper) center/100% 100%;filter:drop-shadow(1px 3px 2px #53391c70);transform:rotate(-.35deg)}
+.choice-option:nth-child(even){transform:rotate(.45deg)}
+.choice-option:hover{background:var(--old-paper) center/100% 100%;translate:4px -1px;filter:brightness(1.08) drop-shadow(1px 5px 3px #53391c70);transform:none}
+.choice-option small{color:#694829}.choice-option:before{content:'✧';color:#845b2e;font-size:22px}
+.chapter-stop{border:0;background:var(--old-paper) center/100% 100%;color:#51371f;box-shadow:none;filter:brightness(.76) drop-shadow(1px 3px 3px #0009);transform:rotate(-.8deg);transition:filter .25s,translate .25s,rotate .25s}
+.chapter-stop:nth-child(even){transform:rotate(.7deg)}
+.chapter-stop.active{background:var(--old-paper) center/100% 100%;filter:drop-shadow(1px 3px 4px #0009);color:#4a2e19}
+.chapter-stop small{color:#78582f}.chapter-stop:hover:not(:disabled){translate:0 -4px;transform:rotate(0deg);filter:brightness(1.08) drop-shadow(1px 7px 3px #0009)}
+.chapter-stop:before{display:none}
+.chapter-stop.active:after{content:'';position:absolute;width:9px;height:9px;right:10px;top:8px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#c77758,#713623 65%,#371d15);box-shadow:1px 2px 3px #44251177}
+
+.parchment{border:0;outline:0;background:var(--old-paper) center/100% 100%;box-shadow:none;filter:drop-shadow(2px 9px 10px #0009)}
+.parchment:before{inset:15px 18px;border:1px solid #79512a44;border-radius:11px 3px 12px 5px}
+.parchment:after{inset:6px;top:auto;bottom:7px;height:5px;background:linear-gradient(90deg,transparent,#71522e33,transparent);opacity:.65}
+.dialogue{padding-top:40px;padding-bottom:43px}
+.speaker-name{border:1px solid #a78750;background:var(--metal-grain) center/210px;color:#f5dbab;box-shadow:inset 0 0 0 3px #31221588,1px 4px 5px #0008;border-radius:18px 3px 16px 3px;text-shadow:0 2px 2px #000}
+.corner-gear{color:#7d592e;filter:drop-shadow(1px 2px 1px #271a1299)}
+.dialogue-tools button{border-bottom:1px solid #7b512e66;letter-spacing:1px}
+.choice-sheet{padding-top:34px;padding-bottom:32px}
+
+/* Bound leather, protruding leaves, page curls, and uneven paper tabs. */
+dialog{background:linear-gradient(#1b140deb,#1b140deb),var(--metal-grain) center/260px;border:1px solid #715337;border-radius:13px 5px 17px 7px;box-shadow:inset 0 0 0 4px #291b12,inset 0 0 0 6px #96704755,0 20px 90px #000d}
+.casebook-modal,.collection-modal{background:linear-gradient(#1b140de8,#1b140df5),var(--metal-grain) center/280px;padding-bottom:24px}
+.modal-head{border-bottom-style:double;border-bottom-width:3px;border-color:#8d70463b}
+.archive-tabs{gap:3px;padding-bottom:3px}.archive-tabs button{clip-path:none;padding:13px 24px;transform:rotate(-1deg);color:#4c321d;filter:brightness(.77) drop-shadow(0 1px 2px #0009)}
+.archive-tabs button:nth-child(even){transform:rotate(1.3deg)}.archive-tabs button.selected{translate:0 -3px}
+.book-index{border:1px solid #83613c;border-radius:7px 2px 9px 4px;background:linear-gradient(#1c1610dd,#17110cef),var(--metal-grain) center/180px;box-shadow:inset 0 0 0 4px #2c2015,inset 0 0 0 5px #8f714533}
+.person-index-button{padding:11px 7px;border-radius:3px 8px 4px 2px}
+.person-index-button.active small,.person-index-button.active b{color:#6a4a29}
+.archive-small-button{padding:12px 5px;font-family:'SimSun',serif;color:#51361f}
+.book-spread{border:0;border-radius:18px 9px 18px 8px;background:var(--metal-grain) center/240px;padding:9px 10px 13px;gap:0;box-shadow:0 1px 0 2px #2b1a0f,0 3px 0 3px #876039,0 6px 0 3px #352315,0 10px 0 3px #a88654,0 12px 0 4px #302015,3px 20px 27px #000a;isolation:isolate}
+.book-spread:before{content:'';position:absolute;inset:3px;border:1px dashed #bb92577a;border-radius:15px 7px 16px 6px;pointer-events:none;z-index:7}
+.book-spread:after{top:9px;bottom:13px;width:36px;left:calc(50% - 18px);background:linear-gradient(90deg,transparent,#53351b44 35%,#23160db0 49%,#f5d8a24d 64%,transparent)}
+.book-page,.book-left,.book-right{border:0;border-radius:8px 4px 12px 7px;background:var(--old-paper) center/100% 100%;box-shadow:none;padding-top:26px;padding-bottom:28px}
+.book-left{box-shadow:inset -12px 0 15px -12px #35230c88}
+.book-right{box-shadow:inset 12px 0 15px -12px #35230c88}
+.book-right:before{content:'';position:absolute;right:10px;top:10px;width:22px;height:22px;border-right:3px double #73512688;border-top:3px double #73512688;border-radius:0 4px 0 0;pointer-events:none}
+.book-footer{margin-top:24px}.book-turn-button{font-size:12px;padding:10px 23px}
+.character-photo{outline:0;border:0;padding:13px 13px 33px;background:var(--old-paper) center/100% 100%;box-shadow:none;filter:drop-shadow(2px 4px 3px #5a3b2566);transform:rotate(.6deg)}
+.character-photo small{bottom:7px}.character-photo:after{content:'';position:absolute;bottom:0;right:0;width:23px;height:26px;background:linear-gradient(135deg,transparent 48%,#b89865 50%,#e4cda4 70%,transparent 72%);pointer-events:none}
+.tape{background:var(--old-paper) center/100% 100%;opacity:.78;filter:sepia(.4) brightness(.75);clip-path:none}
+.leaf-front,.leaf-back{background:var(--old-paper) center/100% 100%;border:0;border-radius:6px 4px 10px 3px}
+.turning-leaf{will-change:transform;contain:layout style;animation-timing-function:cubic-bezier(.32,.08,.22,1)}
+.leaf-front,.leaf-back{transform:translateZ(0);box-shadow:0 3px 12px #291a0d44}
+.leaf-back{transform:rotateY(180deg) translateZ(1px)}
+
+.character-field{border-bottom-style:dashed;border-color:#8a633f55}
+.folio-code{border-bottom-style:double;border-bottom-width:3px;border-color:#8e704d66}
+.paper-stamp{border-radius:50% 45% 48% 43%;padding:7px 10px;opacity:.6;border-style:double;border-width:3px;font-size:17px}
+.photo-desk{border-radius:8px 3px 11px 4px;background:linear-gradient(#21170dd9,#21170ded),var(--metal-grain) center/240px;border-color:#6d502e}
+.pinned-card{background:var(--old-paper) center/100% 100%;border:0;padding:16px 15px 21px;box-shadow:none;filter:drop-shadow(3px 5px 3px #0008);border-radius:5px 9px 3px 6px}
+.pinned-card:hover,.pinned-card.chosen{box-shadow:none;filter:brightness(1.08) drop-shadow(4px 8px 4px #0009)}
+.pinned-card.chosen .card-photo{outline:2px solid #9d6036;outline-offset:3px}
+.card-photo{border:2px solid #886a424d;border-radius:2px 5px 3px 1px}
+.collection-detail{border:0;outline:0;background:var(--old-paper) center/100% 100%;padding:31px 25px;box-shadow:none;filter:drop-shadow(4px 8px 6px #0009);transform:rotate(.5deg)}
+.clipboard-clip{top:-9px;height:22px;background:var(--metal-grain) center/120px;border-color:#ad8a52;border-radius:6px 4px 3px 2px}
+.collection-heading>span{border:0;color:#6c4a27;background:var(--old-paper) center/100% 100%;padding:12px 20px}
+.collection-filters button{padding:10px 20px;font-size:13px;filter:brightness(.82) drop-shadow(0 2px 1px #0009)}
+.note-entry,.save-row,.album-card,.world-card{border:0;background:var(--old-paper) center/100% 100%;color:#53391f;box-shadow:none;filter:drop-shadow(1px 4px 3px #0008);padding:24px}
+:is(.note-entry,.album-card,.world-card) h3{color:#50331c}
+:is(.note-entry,.album-card,.world-card) p,.save-row small{color:#6e4e2d}
+.world-card>span{color:#906a3f}.note-entry .note-tag{color:#855c2b}.save-row .brass-button{filter:brightness(.83) drop-shadow(1px 2px 2px #71492255)}
+.world-card:nth-child(2n){transform:rotate(.45deg)}.world-card:nth-child(2n+1){transform:rotate(-.4deg)}
+.ending-card{background:linear-gradient(#24180df0,#140e09f5),var(--metal-grain) center/300px;border-radius:22px 5px 20px 7px}
+/* Keep text painted directly: some Chromium builds lose static text in filtered panels. */
+.chapter-stop,.chapter-stop.active,.chapter-stop:hover:not(:disabled),.collection-detail,.world-card,.note-entry,.save-row,.album-card{filter:none}
+@media(max-width:1000px){.book-page{padding-left:22px;padding-right:22px}.collection-filters button{padding:10px 13px}}
+@media(max-width:650px) and (orientation:portrait){.dialogue{padding:34px 24px 43px}.book-spread{padding:7px 7px 12px}.book-page{padding:22px 20px 28px}.book-footer{margin-top:23px}.book-turn-button{padding:10px 14px;letter-spacing:1px}.archive-tabs button{padding:12px 19px}.collection-filters{gap:3px;flex-wrap:wrap}.collection-filters button{padding:10px 13px}.collection-detail{padding:28px 23px}.world-card{padding:23px}.character-photo{padding:12px 12px 30px}.choice-option{padding-top:14px;padding-bottom:14px}.chapter-stop{padding-left:12px}.casebook-modal,.collection-modal{padding-bottom:23px}}
+@media(prefers-reduced-motion:reduce){.transition.gear-veil.on{background:#231a11}.gear-carriage{display:none}.transition.gear-veil.on.clearing{opacity:0}.world-card,.chapter-stop{transform:rotate(0deg)}}

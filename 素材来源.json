@@ -1,0 +1,51 @@
+{
+  "sourceVideo": "e17f8a7f38fa618163e0003200278e0f_raw.mp4",
+  "clips": [
+    {
+      "file": "media/arrival.mp4",
+      "start": 0,
+      "end": 65
+    },
+    {
+      "file": "media/door-scene.mp4",
+      "start": 76,
+      "end": 119
+    },
+    {
+      "file": "media/darkroom.mp4",
+      "start": 119,
+      "end": 155
+    },
+    {
+      "file": "media/night.mp4",
+      "start": 155,
+      "end": 252
+    },
+    {
+      "file": "media/list-scene.mp4",
+      "start": 252,
+      "end": 270
+    },
+    {
+      "file": "media/sheep-scene.mp4",
+      "start": 270,
+      "end": 282
+    },
+    {
+      "file": "media/clock-scene.mp4",
+      "start": 282,
+      "end": 305
+    }
+  ],
+  "standees": "从用户提供的角色设定图裁切并去除白底，未重新生成角色",
+  "backgrounds": "走廊循环为原片片段；房间与暗房循环为已有空场美术的缓慢推移；两类背景循环均无声",
+  "interfaceMaterials": "本地程序生成纸张纹理、透明不规则纸边、拉丝旧铜纹理及带实心背板的齿轮SVG；用户参考图仅用于风格参考，未直接截取水印素材。",
+  "dialogueMusic": {
+    "source": "用户提供的 TapNow_1791476107911_片尾曲_1 (1).wav",
+    "use": "对白低音量循环背景音乐，转码MP3并统一响度；独立音量控制"
+  },
+  "videoEdits": {
+    "opening": "新入住文件从原片0.833333秒黑屏开始，原始文件保留供手记定位",
+    "door-scene": "23.000—25.791667秒，在1280x720画面x612 y630 w60 h34处填黑，仅遮错误中文字符"
+  }
+}
